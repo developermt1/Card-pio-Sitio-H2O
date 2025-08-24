@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sítio H2O Field - Cardápio</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('F9D8D845-D65F-4BF5-A753-597B7B361BB9.png') no-repeat center center fixed;
+      background-size: cover;
+      color:#fff;
+      line-height:1.6;
+    }
+    header {
+      padding:1.5rem 2rem;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:rgba(0,0,0,0.4);
+    }
+    header h1 {
+      font-size:2rem;
+      color:#fff;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    }
+    .hero {
+      text-align:center;
+      padding:3rem 1rem;
+      background:rgba(0,0,0,0.3);
+    }
+    .hero h2 {
+      font-size:2.2rem;
+      margin-bottom:1rem;
+      color:#fff;
+    }
+    .hero p {
+      max-width:600px;
+      margin:0 auto;
+      color:#eee;
+    }
+    .category {
+      max-width:1200px;
+      margin:2rem auto;
+      padding:0 1rem;
+    }
+    .category h2 {
+      margin:2rem 0 1rem;
+      font-size:1.8rem;
+      text-align:center;
+      color:#ffcc00;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    }
+    .cards {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:2rem;
+    }
+    .card {
+      border-radius:16px;
+      overflow:hidden;
+      transition:0.3s;
+      background:rgba(255,255,255,0.9);
+      color:#000;
+      text-align:center;
+      box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    }
+    .card:hover {
+      transform:translateY(-5px);
+    }
+    .card img {
+      width:100%;
+      height:200px;
+      object-fit:cover;
+      transition: transform 0.4s ease;
+    }
+    .card:hover img {
+      transform: scale(1.05);
+    }
+    .card h3 {
+      margin:1rem 0 0.5rem;
+      font-size:1.4rem;
+      color:#0066cc;
+    }
+    .card p {
+      margin:0 1rem 1.5rem;
+      color:#333;
+      font-size:0.95rem;
+    }
+    footer {
+      text-align:center;
+      padding:1.5rem;
+      background:rgba(0,0,0,0.4);
+      font-size:.9rem;
+      color:#fff;
+      margin-top:2rem;
+    }
+    @media(max-width:600px) {
+      header h1 { font-size:1.5rem; }
+      .hero h2 { font-size:1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌴 Sítio H2O Field - Cardápio 🌊</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Bem-vindo ao nosso cardápio digital!</h2>
+    <p>Refresque-se com comidas e bebidas deliciosas para aproveitar ainda mais o parque aquático.</p>
+  </section>
+
+  <!-- DRINKS -->
+<section class="category" id="drinks">
+  <h2>🍹 Drinks</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1566417713940-fe7c737a9df8" alt="Tropical Kale">
+      <h3>Tropical Kale</h3>
+      <p>Rum, licor de cereja, suco de abacaxi, limão macerado, espuma de gengibre.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625602814339-c0e248a5bfcf" alt="Havana Kamikaze">
+      <h3>Havana Kamikaze</h3>
+      <p>Rum, leite de coco, suco de abacaxi.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1564859226313-6c3b5e65b08e" alt="Piña Colada">
+      <h3>Piña Colada</h3>
+      <p>Rum, leite de coco, suco de abacaxi.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="Blue Summer">
+      <h3>Blue Summer</h3>
+      <p>Vodka, curaçau blue, suco de limão, espuma de limão siciliano.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621983693280-4da64cbe3a23" alt="Paradise Kiwi H2O">
+      <h3>Paradise Kiwi H2O</h3>
+      <p>Cachaça ou vodka, limão macerado, kiwi macerado, espuma de frutas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080875831-9c07d5f4e4b3" alt="Surfhill Summer Sunrise">
+      <h3>Surfhill Summer Sunrise</h3>
+      <p>Vodka, licor de pêssego, suco de laranja, xarope de groselha, curaçau blue.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581404917879-860d92d6fe10" alt="Sex on the Beach">
+      <h3>Sex on the Beach</h3>
+      <p>Vodka, licor de pêssego, suco de laranja, xarope de groselha, espuma de frutas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598515213692-c77faccd1ef0" alt="Caipirinha H2O">
+      <h3>Caipirinha H2O</h3>
+      <p>Cachaça ou vodka, limão grande, cubos de gelo.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87" alt="Cosmopolitan Lahetô">
+      <h3>Cosmopolitan Lahetô</h3>
+      <p>Vodka, suco de limão, suco de cranberry, licor de laranja, espuma de frutas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1630164153961-41c6c22fcf04" alt="Caribbean Joy">
+      <h3>Caribbean Joy</h3>
+      <p>Rum, licor de baunilha, suco de abacaxi, limão siciliano, espuma de frutas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1628802989477-4d4f7bda1c79" alt="Malibu Hani">
+      <h3>Malibu Hani</h3>
+      <p>Rum, água de coco, suco de limão, fatia de limão, espuma de frutas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d" alt="Saidêra Opalão">
+      <h3>Saidêra Opalão</h3>
+      <p>Coquetel de blueberry, gelo de coco, fanta uva, espuma de blueberry.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621996346565-871e4b1cd5df" alt="Margarita Espirall">
+      <h3>Margarita Espirall</h3>
+      <p>Tequila, licor de laranja, suco de limão, raspas de limão, calda de limão, sal na borda da taça.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080876228-3a18eac9d1a8" alt="Brisa de Verão">
+      <h3>Brisa de Verão</h3>
+      <p>Vodka, melancia fatiada, gengibre raspado, limão siciliano, hortelã, espuma de frutas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080876093-b22e4ec7a7fb" alt="Splash Orange">
+      <h3>Splash Orange</h3>
+      <p>Gin, splash laranja e manga, morangos macerados, espuma de limão siciliano.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- PORÇÕES -->
+<section class="category" id="porcoes">
+  <h2>🍗 Porções</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604909053117-77e584389bcc" alt="Batata Frita">
+      <h3>Batata Frita</h3>
+      <p>Clássica e crocante, perfeita para compartilhar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605478371396-72a5a5c2c9d8" alt="Aipim Frito">
+      <h3>Aipim Frito</h3>
+      <p>Crocante por fora e macio por dentro.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1589307004173-3c3a5e84f8f2" alt="Calabresa Acebolada">
+      <h3>Calabresa Acebolada</h3>
+      <p>Sabor marcante com cebola dourada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944958970-abc4f3d3b6c4" alt="Frango à Passarinho">
+      <h3>Frango à Passarinho</h3>
+      <p>Crocância que conquista no primeiro pedaço.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959305-5477f7e33c9f" alt="Batata com Calabresa">
+      <h3>Batata com Calabresa</h3>
+      <p>Combinação deliciosa e bem temperada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601050690597-31c52f3c2997" alt="Filé de Frango">
+      <h3>Filé de Frango</h3>
+      <p>Grelhado no ponto certo e muito suculento.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1553163147-622ab57be1c7" alt="Churrasquinho Bovino">
+      <h3>Churrasquinho Bovino</h3>
+      <p>Sabor autêntico do churrasco tradicional.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" alt="Churrasquinho Misto">
+      <h3>Churrasquinho Misto</h3>
+      <p>Seleção de carnes variadas para todos os gostos.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944958970-abc4f3d3b6c4" alt="Frango à Passarinho com Batata Frita">
+      <h3>Frango à Passarinho c/ Batata Frita</h3>
+      <p>Acompanhamento perfeito para compartilhar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959305-5477f7e33c9f" alt="Frango à Passarinho com Aipim">
+      <h3>Frango à Passarinho c/ Aipim</h3>
+      <p>Um clássico com toque especial.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959424-5477f7e33c9f" alt="Carne Seca com Aipim">
+      <h3>Carne Seca c/ Aipim</h3>
+      <p>Um prato típico, cheio de sabor.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604908177350-d73487d72f9f" alt="Arroz">
+      <h3>Arroz</h3>
+      <p>Branquinho e soltinho, no ponto certo.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959477-abc4f3d3b6c4" alt="Feijão">
+      <h3>Feijão</h3>
+      <p>Tradicional, temperado e saboroso.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604909053117-77e584389bcc" alt="Farofa">
+      <h3>Farofa</h3>
+      <p>Crocante e saborosa, o acompanhamento perfeito.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959305-5477f7e33c9f" alt="Prato Feito">
+      <h3>Prato Feito</h3>
+      <p>Arroz, feijão, farofa, fritas e churrasco misto.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080876093-b22e4ec7a7fb" alt="Linguiça de Porco">
+      <h3>Linguiça de Porco</h3>
+      <p>Bem temperada e saborosa.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1589307004173-3c3a5e84f8f2" alt="Linguiça de Porco com Aipim">
+      <h3>Linguiça de Porco c/ Aipim</h3>
+      <p>Combinação irresistível.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080876228-3a18eac9d1a8" alt="Costela de Porco com Aipim">
+      <h3>Costela de Porco c/ Aipim</h3>
+      <p>Suculenta e deliciosa.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604909053117-77e584389bcc" alt="Carne Seca com Batata Frita">
+      <h3>Carne Seca c/ Batata Frita</h3>
+      <p>Clássico brasileiro que não pode faltar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" alt="Churrasco Misto com Batata Frita">
+      <h3>Churrasco Misto c/ Batata Frita</h3>
+      <p>Completo e delicioso.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1553163147-622ab57be1c7" alt="Churrasco Misto com Aipim">
+      <h3>Churrasco Misto c/ Aipim</h3>
+      <p>Mais sabor para seu dia.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1553163147-622ab57be1c7" alt="Churrasco Bovino com Aipim">
+      <h3>Churrasco Bovino c/ Aipim</h3>
+      <p>Sabor marcante com acompanhamento perfeito.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604909053117-77e584389bcc" alt="Churrasco Bovino com Batata Frita">
+      <h3>Churrasco Bovino c/ Batata Frita</h3>
+      <p>Clássico irresistível e crocante.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1630164153961-41c6c22fcf04" alt="Rã à Milanesa">
+      <h3>Rã à Milanesa</h3>
+      <p>Crocante e sabor diferenciado.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581404917879-860d92d6fe10" alt="Camarão Tradicional">
+      <h3>Camarão Tradicional</h3>
+      <p>Um clássico dos frutos do mar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621983693280-4da64cbe3a23" alt="Gurjão de Frango">
+      <h3>Gurjão de Frango</h3>
+      <p>Empanado, crocante e irresistível.</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- PEIXES -->
+<section class="category" id="peixes">
+  <h2>🐟 Peixes</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959477-5477f7e33c9f" alt="Manjubinha">
+      <h3>Manjubinha</h3>
+      <p>Peixinhos fritos, crocantes e irresistíveis.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959305-5477f7e33c9f" alt="Posta de Tilápia">
+      <h3>Posta de Tilápia</h3>
+      <p>Suculenta e bem temperada, preparada na medida certa.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038884-0c4a96522132" alt="Filé de Peixe em Tiras">
+      <h3>Filé de Peixe em Tiras</h3>
+      <p>Macio e empanado, perfeito para petiscar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944958970-abc4f3d3b6c4" alt="Filé de Sardinha">
+      <h3>Filé de Sardinha</h3>
+      <p>Tradicional e saboroso, direto do mar para sua mesa.</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- LANCHES -->
+<section class="category" id="lanches">
+  <h2>🍔 Lanches</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604909053117-77e584389bcc" alt="Coxinha / Bolinho de Aipim">
+      <h3>Coxinha / Bolinho de Aipim G</h3>
+      <p>Clássicos salgados brasileiros, crocantes e recheados.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1606788075761-31ae72fa3ea0" alt="Pastel Grande">
+      <h3>Pastel Grande</h3>
+      <p>Sabores de pizza, carne, queijo ou frango. Crocante e recheado.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603048297172-c9a82a0e4f57" alt="Sanduíche de Calabresa">
+      <h3>Sanduíche de Calabresa</h3>
+      <p>Feito com pão fresquinho e calabresa acebolada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550317138-10000687a72b" alt="Sanduíche de Carne">
+      <h3>Sanduíche de Carne</h3>
+      <p>Suculento, recheado com carne grelhada e temperada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603048556291-8cb4ef9c4e08" alt="Misto Quente">
+      <h3>Misto Quente</h3>
+      <p>Pão francês ou de forma, recheado com presunto e queijo.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Café">
+      <h3>Café</h3>
+      <p>Quentinho e aromático, para acompanhar seu lanche.</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- SALGADINHOS & DOCES -->
+<section class="category" id="salgados">
+  <h2>🥟 Salgadinhos & Doces</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621784563330-28c7e6a0f37b" alt="Biscoito Torcida">
+      <h3>Biscoito Torcida</h3>
+      <p>Crocante e temperado, ideal para acompanhar bebidas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604908177350-d73487d72f9f" alt="Biscoito Fofura">
+      <h3>Biscoito Fofura</h3>
+      <p>Tradicional e saboroso, perfeito para petiscar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1589987607627-616e13f8e8a6" alt="Biscoito Doce">
+      <h3>Biscoito Doce</h3>
+      <p>Leve e adocicado, ótima opção para adoçar o dia.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038884-0c4a96522132" alt="Biscoito Elma Chips">
+      <h3>Biscoito Elma Chips</h3>
+      <p>Clássico dos lanches, crocante e saboroso.</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- BEBIDAS -->
+<section class="category" id="bebidas">
+  <h2>🥤 Bebidas</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1580870069867-74c57ee1bb07" alt="Água sem Gás 500ml">
+      <h3>Água sem Gás 500ml</h3>
+      <p>Refrescante e indispensável para hidratar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1616401784845-b14e63051a2c" alt="Água com Gás 500ml">
+      <h3>Água com Gás 500ml</h3>
+      <p>Levemente gaseificada e muito refrescante.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1616401784681-c8d2e57c5bc7" alt="Água sem Gás 1,5L">
+      <h3>Água sem Gás 1,5L</h3>
+      <p>Ideal para compartilhar e manter a hidratação.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd" alt="Água Tônica">
+      <h3>Água Tônica</h3>
+      <p>Refrescante e com sabor levemente amargo.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1587731556938-38755b4803a6" alt="Guaraná Natural Copo">
+      <h3>Guaraná Natural Copo</h3>
+      <p>Sabor autêntico e energético da fruta amazônica.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3" alt="H2O">
+      <h3>H2O</h3>
+      <p>Leve, gaseificada e saborizada, ótima para refrescar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1608181831694-3b142d0ef4c3" alt="Gatorade">
+      <h3>Gatorade</h3>
+      <p>Bebida isotônica que repõe sais minerais.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603126857176-0e3b2d0bbd38" alt="Lipton">
+      <h3>Lipton</h3>
+      <p>Chá gelado leve e refrescante.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1607330288753-0c8b05d49563" alt="Mate Leão">
+      <h3>Mate Leão</h3>
+      <p>Chá gelado tradicional e saboroso.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1561043433-aaf687c4cf04" alt="Suco Lata">
+      <h3>Suco Lata</h3>
+      <p>Prático, gelado e cheio de sabor natural.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1607344645866-009c44e0f824" alt="Suco Integral 100%">
+      <h3>Suco Integral 100%</h3>
+      <p>Sabor natural, saudável e sem conservantes.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581044777550-4cfa60706c86" alt="Suco Garrafa 1,5L / Caixa">
+      <h3>Suco Garrafa 1,5L / Suco Caixa</h3>
+      <p>Perfeito para dividir, refrescante e saboroso.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1606788075761-6f9b8b62a7f0" alt="Refrigerante Lata">
+      <h3>Refrigerante Lata</h3>
+      <p>Clássico gelado na medida certa.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1584267385494-9fdd9a69dfaf" alt="Coca Cola 2L">
+      <h3>Coca Cola 2L</h3>
+      <p>Para compartilhar momentos com muito sabor.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1628557044794-69d5c0cf19a6" alt="Refrigerante 2L">
+      <h3>Refrigerante 2L</h3>
+      <p>Sabores: guaraná, uva, laranja e limão.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1626814026161-5a1c89f2b24d" alt="RedBull, Carabao e Monster">
+      <h3>RedBull, Carabao e Monster</h3>
+      <p>Energéticos poderosos para repor a energia.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1630983356696-95fd6a07ed34" alt="Energético 1L">
+      <h3>Energético 1L</h3>
+      <p>Tamanho família, energia em dose reforçada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1629974206270-8aaf31a9e5f4" alt="Energético 2L">
+      <h3>Energético 2L</h3>
+      <p>Grande e potente, ideal para compartilhar.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1627662318534-4d40863c19e4" alt="Balde de Gelo">
+      <h3>Balde de Gelo</h3>
+      <p>Essencial para manter as bebidas geladas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1599999909279-742d89f2bf53" alt="Saco de Gelo">
+      <h3>Saco de Gelo</h3>
+      <p>Perfeito para resfriar garrafas e latinhas.</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- CERVEJAS -->
+<section class="category" id="cervejas">
+  <h2>🍺 Cervejas</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1623480710970-3e0df49a6f7d" alt="Antárctica / Brahma Lata">
+      <h3>Antárctica / Brahma Lata</h3>
+      <p>Clássicas do Brasil, sempre geladas e refrescantes.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d" alt="Cervejas Importadas">
+      <h3>Cervejas Importadas</h3>
+      <p>Sabores internacionais para os apreciadores exigentes.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038511-3bcb36d4be7b" alt="Cerveja Preta Lata">
+      <h3>Cerveja Preta Lata</h3>
+      <p>Encorpada, com sabor intenso e marcante.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598515213692-c77faccd1ef0" alt="Skol Beats">
+      <h3>Skol Beats</h3>
+      <p>Moderna, com sabores diferenciados e vibrantes.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038884-0c4a96522132" alt="Balde Antárctica / Brahma 10 unid">
+      <h3>Balde Antárctica / Brahma 10 unid</h3>
+      <p>Ideal para dividir com a galera e manter a festa gelada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1627662318534-4d40863c19e4" alt="Balde Antárctica / Brahma 5 unid">
+      <h3>Balde Antárctica / Brahma 5 unid</h3>
+      <p>Praticidade e sabor, perfeito para pequenos grupos.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621983693280-4da64cbe3a23" alt="Balde Império 5 unid">
+      <h3>Balde Império 5 unid</h3>
+      <p>Tradicional e saborosa, servida sempre gelada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1628802989477-4d4f7bda1c79" alt="Balde Império 10 unid">
+      <h3>Balde Império 10 unid</h3>
+      <p>Perfeito para comemorar em grande estilo.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581404917879-860d92d6fe10" alt="Balde Heineken 5 unid">
+      <h3>Balde Heineken 5 unid</h3>
+      <p>Refrescância e qualidade premium em cada garrafa.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604909053117-77e584389bcc" alt="Balde Heineken 10 unid">
+      <h3>Balde Heineken 10 unid</h3>
+      <p>Para grandes grupos, com a qualidade da Heineken.</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- SORVETES & AÇAÍ -->
+<section class="category" id="sorvetes">
+  <h2>🍨 Sorvetes & Açaí</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Picolé Comum">
+      <h3>Picolé Comum</h3>
+      <p>Refrescante e saboroso, perfeito para os dias quentes.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb" alt="Picolé Sode Max">
+      <h3>Picolé Sode Max</h3>
+      <p>Mais sabor e refrescância em cada mordida.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959305-5477f7e33c9f" alt="Sorvete Pote P">
+      <h3>Sorvete Pote P</h3>
+      <p>Cremosidade e sabor em tamanho ideal.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038884-0c4a96522132" alt="Sorvete Pote G">
+      <h3>Sorvete Pote G</h3>
+      <p>Mais quantidade para compartilhar com amigos e família.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504113888839-1c8eb50233d3" alt="Açaí 200ml">
+      <h3>Açaí 200ml</h3>
+      <p>Pequeno e energético, ideal para refrescar rápido.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Açaí 300ml">
+      <h3>Açaí 300ml</h3>
+      <p>Na medida certa para dar energia e refrescância.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944958970-abc4f3d3b6c4" alt="Açaí 500ml">
+      <h3>Açaí 500ml</h3>
+      <p>Porção generosa para matar a vontade.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb" alt="Açaí 700ml">
+      <h3>Açaí 700ml</h3>
+      <p>Grande, cheio de energia e sabor irresistível.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504113888839-1c8eb50233d3" alt="Açaí 1L">
+      <h3>Açaí 1L</h3>
+      <p>Tamanho família, para compartilhar e se refrescar.</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- BEBIDAS ALCOÓLICAS -->
+<section class="category" id="alcoolicas">
+  <h2>🍸 Bebidas Alcoólicas</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038884-0c4a96522132" alt="Ice Lata">
+      <h3>Ice - Lata</h3>
+      <p>Refrescante e prática, ideal para curtir momentos leves.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87" alt="Caipvodka / Caipirinha 300ml">
+      <h3>Caipvodka / Caipirinha 300ml</h3>
+      <p>Clássico brasileiro em sua versão individual.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959305-5477f7e33c9f" alt="Copo de Vinho">
+      <h3>Copo de Vinho</h3>
+      <p>Elegância em dose única para acompanhar seu momento.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601050690597-31c52f3c2997" alt="Chopp de Vinho P">
+      <h3>Chopp de Vinho P</h3>
+      <p>Leve e saboroso, servido bem gelado.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581404917879-860d92d6fe10" alt="Chopp de Vinho G">
+      <h3>Chopp de Vinho G</h3>
+      <p>Versão maior, perfeita para dividir ou aproveitar sozinho.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d" alt="Vinho Garrafa">
+      <h3>Vinho Garrafa</h3>
+      <p>Completo e elegante, ideal para compartilhar em ocasiões especiais.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038511-3bcb36d4be7b" alt="Jurupinga Garrafa">
+      <h3>Jurupinga Garrafa</h3>
+      <p>Doce e suave, a bebida que conquistou o Brasil.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038884-0c4a96522132" alt="Dose de Destilado">
+      <h3>Dose de Destilado</h3>
+      <p>Doses variadas para todos os gostos, a partir da sua escolha.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1628802989477-4d4f7bda1c79" alt="Combo Vodka + Suco Del Valle">
+      <h3>Combo: Vodka + Suco Del Valle</h3>
+      <p>Perfeito para acompanhar sua diversão com frescor e energia.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598515213692-c77faccd1ef0" alt="Combo Red Label + 5 Red Bull">
+      <h3>Combo: Red Label + 5 Red Bull</h3>
+      <p>Energia e sofisticação em uma combinação única.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080876228-3a18eac9d1a8" alt="Combo Smirnoff + 5 Red Bull">
+      <h3>Combo: Smirnoff + 5 Red Bull</h3>
+      <p>Equilíbrio perfeito para manter a energia da festa.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621983693280-4da64cbe3a23" alt="Combo Smirnoff + Energético 1L">
+      <h3>Combo: Smirnoff + Energético 1L</h3>
+      <p>Ideal para compartilhar e manter o ritmo.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d" alt="Copão Whisky + Energético">
+      <h3>Copão Whisky + Energético</h3>
+      <p>Combinação forte e saborosa para levantar o astral.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038511-3bcb36d4be7b" alt="Copão Smirnoff + Energético">
+      <h3>Copão Smirnoff + Energético</h3>
+      <p>Potência e frescor em cada gole.</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- DIVERSOS -->
+<section class="category" id="diversos">
+  <h2>🍴 Diversos</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625944959477-5477f7e33c9f" alt="Fósforo">
+      <h3>Fósforo</h3>
+      <p>Item essencial para acender seu churrasco com praticidade.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1589307004173-3c3a5e84f8f2" alt="Acendedor">
+      <h3>Acendedor</h3>
+      <p>Facilidade e rapidez para iniciar o fogo do churrasco.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601050690597-31c52f3c2997" alt="Garfo de Churrasco">
+      <h3>Garfo de Churrasco</h3>
+      <p>Utensílio ideal para manusear carnes com segurança.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604908177350-d73487d72f9f" alt="Tábua de Carne">
+      <h3>Tábua de Carne</h3>
+      <p>Prática e resistente, perfeita para preparar cortes especiais.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e" alt="Ficha de Jogos">
+      <h3>Ficha de Jogos</h3>
+      <p>Garanta a diversão com nossas fichas exclusivas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080875831-9c07d5f4e4b3" alt="Sal Grosso">
+      <h3>Sal Grosso</h3>
+      <p>Essencial para realçar o sabor do seu churrasco.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598515213692-c77faccd1ef0" alt="Carvão">
+      <h3>Carvão</h3>
+      <p>Qualidade garantida para manter seu fogo aceso.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038884-0c4a96522132" alt="Isqueiro">
+      <h3>Isqueiro</h3>
+      <p>Prático e fácil de usar, sempre à mão para acender o fogo.</p>
+    </div>
+
+  </div>
+</section>
+
+  <footer>
+    <p>© 2025 Sítio H2O Field • Desenvolvido por Mathews</p>
+  </footer>
+</body>
+</html>
